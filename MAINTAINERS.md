@@ -11,12 +11,12 @@
 | Maintainer           | GitHub ID                                           | Affiliation |
 | -------------------- | --------------------------------------------------- | ----------- |
 | Vacha Shah           | [VachaShah](https://github.com/VachaShah)           | Amazon      |
-| Daniel Doubrovkine   | [dblock](https://github.com/dblock)                 | Amazon      |
 | Harsha Vamsi Kalluri | [harshavamsi](https://github.com/harshavamsi)       | Amazon      |
 | Yury Fridlyand       | [Yury-Fridlyand](https://github.com/Yury-Fridlyand) | Bit Quill   |
 
 
 ## Emeritus
-| Maintainer   | GitHub ID                             | Affiliation |
-| ------------ | ------------------------------------- | ----------- |
-| Guian Gumpac | [GumpacG](https://github.com/GumpacG) | Bit Quill   |
+| Maintainer         | GitHub ID                             | Affiliation |
+| ------------------ | ------------------------------------- | ----------- |
+| Daniel Doubrovkine | [dblock](https://github.com/dblock)   | Independent |
+| Guian Gumpac       | [GumpacG](https://github.com/GumpacG) | Bit Quill   |
